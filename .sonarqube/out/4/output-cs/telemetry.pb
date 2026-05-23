@@ -1,0 +1,1 @@
+ZRMC:\Users\mixac\eShopOnWeb\eShopOnWeb\src\Infrastructure\Infrastructure.csprojòCSharp12

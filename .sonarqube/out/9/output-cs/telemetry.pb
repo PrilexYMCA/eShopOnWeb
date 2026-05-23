@@ -1,0 +1,1 @@
+^RQC:\Users\mixac\eShopOnWeb\eShopOnWeb\tests\FunctionalTests\FunctionalTests.csprojòCSharp12

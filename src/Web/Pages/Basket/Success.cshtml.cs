@@ -11,8 +11,4 @@ namespace Microsoft.eShopWeb.Web.Pages.Basket;
 [Authorize]
 public class SuccessModel : PageModel
 {
-    public void OnGet()
-    {
-
-    }
 }

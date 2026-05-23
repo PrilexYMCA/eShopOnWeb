@@ -1,0 +1,17 @@
+v
+kC:\Users\mixac\eShopOnWeb\eShopOnWeb\tests\FunctionalTests\obj\Debug\net8.0\FunctionalTests.AssemblyInfo.csutf-8…
+zC:\Users\mixac\eShopOnWeb\eShopOnWeb\tests\FunctionalTests\obj\Debug\net8.0\.NETCoreApp,Version=v8.0.AssemblyAttributes.csutf-8x
+mC:\Users\mixac\eShopOnWeb\eShopOnWeb\tests\FunctionalTests\obj\Debug\net8.0\FunctionalTests.GlobalUsings.g.csutf-8}
+rC:\Users\mixac\.nuget\packages\microsoft.net.test.sdk\17.9.0\build\netcoreapp3.1\Microsoft.NET.Test.Sdk.Program.csutf-8Y
+PC:\Users\mixac\eShopOnWeb\eShopOnWeb\tests\FunctionalTests\Web\WebTestFixture.csutf-8Y
+PC:\Users\mixac\eShopOnWeb\eShopOnWeb\tests\FunctionalTests\Web\WebPageHelpers.csutf-8^
+UC:\Users\mixac\eShopOnWeb\eShopOnWeb\tests\FunctionalTests\Web\Pages\HomePageOnGet.csutf-8a
+XC:\Users\mixac\eShopOnWeb\eShopOnWeb\tests\FunctionalTests\Web\Pages\Basket\IndexTest.csutf-8d
+[C:\Users\mixac\eShopOnWeb\eShopOnWeb\tests\FunctionalTests\Web\Pages\Basket\CheckoutTest.csutf-8j
+aC:\Users\mixac\eShopOnWeb\eShopOnWeb\tests\FunctionalTests\Web\Pages\Basket\BasketPageCheckout.csutf-8k
+bC:\Users\mixac\eShopOnWeb\eShopOnWeb\tests\FunctionalTests\Web\Controllers\OrderControllerIndex.csutf-8s
+jC:\Users\mixac\eShopOnWeb\eShopOnWeb\tests\FunctionalTests\PublicApi\AuthEndpoints\AuthenticateEndpoint.csutf-8m
+dC:\Users\mixac\eShopOnWeb\eShopOnWeb\tests\FunctionalTests\Web\Controllers\CatalogControllerIndex.csutf-8n
+eC:\Users\mixac\eShopOnWeb\eShopOnWeb\tests\FunctionalTests\Web\Controllers\AccountControllerSignIn.csutf-8_
+VC:\Users\mixac\eShopOnWeb\eShopOnWeb\tests\FunctionalTests\PublicApi\ApiTokenHelper.csutf-8_
+VC:\Users\mixac\eShopOnWeb\eShopOnWeb\tests\FunctionalTests\PublicApi\ApiTestFixture.csutf-8

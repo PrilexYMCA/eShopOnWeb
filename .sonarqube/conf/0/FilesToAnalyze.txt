@@ -1,0 +1,3 @@
+﻿C:\Users\mixac\eShopOnWeb\eShopOnWeb\docker-compose.override.yml
+C:\Users\mixac\eShopOnWeb\eShopOnWeb\docker-compose.yml
+C:\Users\mixac\eShopOnWeb\eShopOnWeb\.dockerignore

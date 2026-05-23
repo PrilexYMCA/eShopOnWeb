@@ -24,10 +24,6 @@ public class LogoutModel : PageModel
         _cache = cache;
     }
 
-    public void OnGet()
-    {
-    }
-
     public async Task<IActionResult> OnPost(string? returnUrl = null)
     {
         await _signInManager.SignOutAsync();

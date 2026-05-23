@@ -1,0 +1,1 @@
+rReC:\Users\mixac\eShopOnWeb\eShopOnWeb\tests\PublicApiIntegrationTests\PublicApiIntegrationTests.csprojòCSharp12

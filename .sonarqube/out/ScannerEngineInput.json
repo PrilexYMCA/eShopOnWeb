@@ -1,0 +1,484 @@
+{
+  "scannerProperties": [
+    {
+      "key": "sonar.scanner.app",
+      "value": "ScannerMSBuild"
+    },
+    {
+      "key": "sonar.scanner.appVersion",
+      "value": "11.2.1"
+    },
+    {
+      "key": "sonar.scanner.bootstrapStartTime",
+      "value": "1779468125000"
+    },
+    {
+      "key": "sonar.projectKey",
+      "value": "eShopOnWeb"
+    },
+    {
+      "key": "sonar.working.directory",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.sonarqube\\out\\.sonar"
+    },
+    {
+      "key": "sonar.projectBaseDir",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb"
+    },
+    {
+      "key": "sonar.pullrequest.cache.basepath",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb"
+    },
+    {
+      "key": "sonar.sources",
+      "value": ""
+    },
+    {
+      "key": "sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "sonar.modules",
+      "value": "1FCBE191-34FE-4B2E-8915-CA81553958AD,715CF7AF-A1EE-40A6-94A0-8DA3F3B2CAE9,0F576306-7E2D-49B7-87B1-EB5D94CFD5FC,7FED7440-2311-4D1E-958B-3E887C585CD2,71368733-80A4-4869-B215-3A7001878577,7C461394-ABDC-43CD-A798-71249C58BA67,B5E4F33C-4667-4A55-AF6A-740F84C4CF3A,227CF035-29B0-448D-97E4-944F9EA850E5,EF6877E6-59CB-43A7-8C2C-E70DD70CC5B6,D53EF010-8F8C-4337-A059-456E19D8AE63,7EFB5482-F942-4C3D-94B0-9B70596E6D0A"
+    },
+    {
+      "key": "1FCBE191-34FE-4B2E-8915-CA81553958AD.sonar.projectKey",
+      "value": "eShopOnWeb:1FCBE191-34FE-4B2E-8915-CA81553958AD"
+    },
+    {
+      "key": "1FCBE191-34FE-4B2E-8915-CA81553958AD.sonar.projectName",
+      "value": "docker-compose"
+    },
+    {
+      "key": "1FCBE191-34FE-4B2E-8915-CA81553958AD.sonar.projectBaseDir",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb"
+    },
+    {
+      "key": "1FCBE191-34FE-4B2E-8915-CA81553958AD.sonar.working.directory",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.sonarqube\\out\\.sonar\\mod0"
+    },
+    {
+      "key": "1FCBE191-34FE-4B2E-8915-CA81553958AD.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "1FCBE191-34FE-4B2E-8915-CA81553958AD.sonar.sources",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\docker-compose.override.yml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\docker-compose.yml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.dockerignore,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.devcontainer\\devcontainer.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.github\\dependabot.yml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.vscode\\extensions.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.vscode\\launch.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.vscode\\tasks.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\infra\\abbreviations.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\infra\\main.bicep,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\infra\\main.parameters.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.github\\workflows\\dotnetcore.yml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.github\\workflows\\richnav.yml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\obj\\Docker\\ContainerToolsExceptions.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\obj\\Docker\\PrerequisiteFailureTelemetry.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.vs\\eShopOnWeb\\config\\applicationhost.config,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.vs\\eShopOnWeb\\v18\\DocumentLayout.backup.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.vs\\eShopOnWeb\\v18\\DocumentLayout.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\infra\\core\\host\\appservice.bicep,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\infra\\core\\host\\appserviceplan.bicep,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\infra\\core\\security\\keyvault-access.bicep,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\infra\\core\\security\\keyvault.bicep,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\infra\\core\\database\\sqlserver\\sqlserver.bicep,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\azure.yaml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\global.json"
+    },
+    {
+      "key": "1FCBE191-34FE-4B2E-8915-CA81553958AD.sonar..scanner.telemetry",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.sonarqube\\out\\0\\Telemetry.json"
+    },
+    {
+      "key": "715CF7AF-A1EE-40A6-94A0-8DA3F3B2CAE9.sonar.projectKey",
+      "value": "eShopOnWeb:715CF7AF-A1EE-40A6-94A0-8DA3F3B2CAE9"
+    },
+    {
+      "key": "715CF7AF-A1EE-40A6-94A0-8DA3F3B2CAE9.sonar.projectName",
+      "value": "BlazorShared"
+    },
+    {
+      "key": "715CF7AF-A1EE-40A6-94A0-8DA3F3B2CAE9.sonar.projectBaseDir",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorShared"
+    },
+    {
+      "key": "715CF7AF-A1EE-40A6-94A0-8DA3F3B2CAE9.sonar.working.directory",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.sonarqube\\out\\.sonar\\mod1"
+    },
+    {
+      "key": "715CF7AF-A1EE-40A6-94A0-8DA3F3B2CAE9.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "715CF7AF-A1EE-40A6-94A0-8DA3F3B2CAE9.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "715CF7AF-A1EE-40A6-94A0-8DA3F3B2CAE9.sonar.sources",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorShared\\obj\\BlazorShared.csproj.nuget.dgspec.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorShared\\obj\\project.assets.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorShared\\bin\\Debug\\net8.0\\BlazorShared.deps.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorShared\\obj\\Debug\\net8.0\\BlazorShared.sourcelink.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorShared\\Attributes\\EndpointAttribute.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorShared\\Authorization\\ClaimValue.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorShared\\Authorization\\Constants.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorShared\\Authorization\\UserInfo.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorShared\\BaseUrlConfiguration.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorShared\\Interfaces\\ICatalogItemService.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorShared\\Interfaces\\ICatalogLookupDataService.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorShared\\Interfaces\\ILookupDataResponse.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorShared\\Models\\CatalogBrand.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorShared\\Models\\CatalogBrandResponse.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorShared\\Models\\CatalogItem.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorShared\\Models\\CatalogType.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorShared\\Models\\CatalogTypeResponse.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorShared\\Models\\CreateCatalogItemRequest.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorShared\\Models\\CreateCatalogItemResponse.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorShared\\Models\\DeleteCatalogItemResponse.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorShared\\Models\\EditCatalogItemResponse.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorShared\\Models\\ErrorDetails.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorShared\\Models\\LookupData.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorShared\\Models\\PagedCatalogItemResponse.cs"
+    },
+    {
+      "key": "715CF7AF-A1EE-40A6-94A0-8DA3F3B2CAE9.sonar.cs.analyzer.projectOutPaths",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.sonarqube\\out\\1"
+    },
+    {
+      "key": "715CF7AF-A1EE-40A6-94A0-8DA3F3B2CAE9.sonar.cs.roslyn.reportFilePaths",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.sonarqube\\out\\1\\Issues.json"
+    },
+    {
+      "key": "715CF7AF-A1EE-40A6-94A0-8DA3F3B2CAE9.sonar.cs.scanner.telemetry",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.sonarqube\\out\\1\\Telemetry.json"
+    },
+    {
+      "key": "0F576306-7E2D-49B7-87B1-EB5D94CFD5FC.sonar.projectKey",
+      "value": "eShopOnWeb:0F576306-7E2D-49B7-87B1-EB5D94CFD5FC"
+    },
+    {
+      "key": "0F576306-7E2D-49B7-87B1-EB5D94CFD5FC.sonar.projectName",
+      "value": "IntegrationTests"
+    },
+    {
+      "key": "0F576306-7E2D-49B7-87B1-EB5D94CFD5FC.sonar.projectBaseDir",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\IntegrationTests"
+    },
+    {
+      "key": "0F576306-7E2D-49B7-87B1-EB5D94CFD5FC.sonar.working.directory",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.sonarqube\\out\\.sonar\\mod2"
+    },
+    {
+      "key": "0F576306-7E2D-49B7-87B1-EB5D94CFD5FC.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "0F576306-7E2D-49B7-87B1-EB5D94CFD5FC.sonar.sources",
+      "value": ""
+    },
+    {
+      "key": "0F576306-7E2D-49B7-87B1-EB5D94CFD5FC.sonar.tests",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\IntegrationTests\\obj\\IntegrationTests.csproj.nuget.dgspec.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\IntegrationTests\\obj\\project.assets.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\IntegrationTests\\bin\\Debug\\net8.0\\appsettings.Development.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\IntegrationTests\\bin\\Debug\\net8.0\\appsettings.Docker.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\IntegrationTests\\bin\\Debug\\net8.0\\appsettings.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\IntegrationTests\\bin\\Debug\\net8.0\\BlazorAdmin.staticwebassets.endpoints.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\IntegrationTests\\bin\\Debug\\net8.0\\BlazorAdmin.staticwebassets.runtime.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\IntegrationTests\\bin\\Debug\\net8.0\\bundleconfig.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\IntegrationTests\\bin\\Debug\\net8.0\\IntegrationTests.deps.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\IntegrationTests\\bin\\Debug\\net8.0\\IntegrationTests.runtimeconfig.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\IntegrationTests\\bin\\Debug\\net8.0\\libman.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\IntegrationTests\\bin\\Debug\\net8.0\\UnitTests.deps.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\IntegrationTests\\bin\\Debug\\net8.0\\UnitTests.runtimeconfig.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\IntegrationTests\\bin\\Debug\\net8.0\\Web.deps.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\IntegrationTests\\bin\\Debug\\net8.0\\Web.runtimeconfig.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\IntegrationTests\\bin\\Debug\\net8.0\\Web.staticwebassets.endpoints.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\IntegrationTests\\bin\\Debug\\net8.0\\Web.staticwebassets.runtime.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\IntegrationTests\\obj\\Debug\\net8.0\\IntegrationTests.sourcelink.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\IntegrationTests\\bin\\Debug\\net8.0\\BlazorDebugProxy\\BrowserDebugHost.runtimeconfig.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\IntegrationTests\\Repositories\\BasketRepositoryTests\\SetQuantities.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\IntegrationTests\\Repositories\\OrderRepositoryTests\\GetById.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\IntegrationTests\\Repositories\\OrderRepositoryTests\\GetByIdWithItemsAsync.cs"
+    },
+    {
+      "key": "0F576306-7E2D-49B7-87B1-EB5D94CFD5FC.sonar.cs.analyzer.projectOutPaths",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.sonarqube\\out\\10"
+    },
+    {
+      "key": "0F576306-7E2D-49B7-87B1-EB5D94CFD5FC.sonar.cs.roslyn.reportFilePaths",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.sonarqube\\out\\10\\Issues.json"
+    },
+    {
+      "key": "0F576306-7E2D-49B7-87B1-EB5D94CFD5FC.sonar.cs.scanner.telemetry",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.sonarqube\\out\\10\\Telemetry.json"
+    },
+    {
+      "key": "7FED7440-2311-4D1E-958B-3E887C585CD2.sonar.projectKey",
+      "value": "eShopOnWeb:7FED7440-2311-4D1E-958B-3E887C585CD2"
+    },
+    {
+      "key": "7FED7440-2311-4D1E-958B-3E887C585CD2.sonar.projectName",
+      "value": "ApplicationCore"
+    },
+    {
+      "key": "7FED7440-2311-4D1E-958B-3E887C585CD2.sonar.projectBaseDir",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\ApplicationCore"
+    },
+    {
+      "key": "7FED7440-2311-4D1E-958B-3E887C585CD2.sonar.working.directory",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.sonarqube\\out\\.sonar\\mod3"
+    },
+    {
+      "key": "7FED7440-2311-4D1E-958B-3E887C585CD2.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "7FED7440-2311-4D1E-958B-3E887C585CD2.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "7FED7440-2311-4D1E-958B-3E887C585CD2.sonar.sources",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\ApplicationCore\\obj\\ApplicationCore.csproj.nuget.dgspec.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\ApplicationCore\\obj\\project.assets.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\ApplicationCore\\bin\\Debug\\net8.0\\ApplicationCore.deps.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\ApplicationCore\\obj\\Debug\\net8.0\\ApplicationCore.sourcelink.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\ApplicationCore\\CatalogSettings.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\ApplicationCore\\Constants\\AuthorizationConstants.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\ApplicationCore\\Entities\\BaseEntity.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\ApplicationCore\\Entities\\BasketAggregate\\Basket.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\ApplicationCore\\Entities\\BasketAggregate\\BasketItem.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\ApplicationCore\\Entities\\BuyerAggregate\\Buyer.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\ApplicationCore\\Entities\\BuyerAggregate\\PaymentMethod.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\ApplicationCore\\Entities\\CatalogBrand.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\ApplicationCore\\Entities\\CatalogItem.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\ApplicationCore\\Entities\\CatalogType.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\ApplicationCore\\Entities\\OrderAggregate\\Address.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\ApplicationCore\\Entities\\OrderAggregate\\CatalogItemOrdered.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\ApplicationCore\\Entities\\OrderAggregate\\Order.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\ApplicationCore\\Entities\\OrderAggregate\\OrderItem.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\ApplicationCore\\Exceptions\\BasketNotFoundException.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\ApplicationCore\\Exceptions\\DuplicateException.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\ApplicationCore\\Exceptions\\EmptyBasketOnCheckoutException.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\ApplicationCore\\Extensions\\GuardExtensions.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\ApplicationCore\\Extensions\\JsonExtensions.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\ApplicationCore\\Interfaces\\IAggregateRoot.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\ApplicationCore\\Interfaces\\IAppLogger.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\ApplicationCore\\Interfaces\\IBasketQueryService.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\ApplicationCore\\Interfaces\\IBasketService.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\ApplicationCore\\Interfaces\\IEmailSender.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\ApplicationCore\\Interfaces\\IOrderService.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\ApplicationCore\\Interfaces\\IReadRepository.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\ApplicationCore\\Interfaces\\IRepository.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\ApplicationCore\\Interfaces\\ITokenClaimsService.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\ApplicationCore\\Interfaces\\IUriComposer.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\ApplicationCore\\Services\\BasketService.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\ApplicationCore\\Services\\OrderService.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\ApplicationCore\\Services\\UriComposer.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\ApplicationCore\\Specifications\\BasketWithItemsSpecification.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\ApplicationCore\\Specifications\\CatalogFilterPaginatedSpecification.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\ApplicationCore\\Specifications\\CatalogFilterSpecification.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\ApplicationCore\\Specifications\\CatalogItemNameSpecification.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\ApplicationCore\\Specifications\\CatalogItemsSpecification.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\ApplicationCore\\Specifications\\CustomerOrdersSpecification.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\ApplicationCore\\Specifications\\CustomerOrdersWithItemsSpecification.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\ApplicationCore\\Specifications\\OrderWithItemsByIdSpec.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\ApplicationCore\\Entities\\EshopDiagram.cd"
+    },
+    {
+      "key": "7FED7440-2311-4D1E-958B-3E887C585CD2.sonar.cs.analyzer.projectOutPaths",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.sonarqube\\out\\2"
+    },
+    {
+      "key": "7FED7440-2311-4D1E-958B-3E887C585CD2.sonar.cs.roslyn.reportFilePaths",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.sonarqube\\out\\2\\Issues.json"
+    },
+    {
+      "key": "7FED7440-2311-4D1E-958B-3E887C585CD2.sonar.cs.scanner.telemetry",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.sonarqube\\out\\2\\Telemetry.json"
+    },
+    {
+      "key": "71368733-80A4-4869-B215-3A7001878577.sonar.projectKey",
+      "value": "eShopOnWeb:71368733-80A4-4869-B215-3A7001878577"
+    },
+    {
+      "key": "71368733-80A4-4869-B215-3A7001878577.sonar.projectName",
+      "value": "BlazorAdmin"
+    },
+    {
+      "key": "71368733-80A4-4869-B215-3A7001878577.sonar.projectBaseDir",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin"
+    },
+    {
+      "key": "71368733-80A4-4869-B215-3A7001878577.sonar.working.directory",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.sonarqube\\out\\.sonar\\mod4"
+    },
+    {
+      "key": "71368733-80A4-4869-B215-3A7001878577.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "71368733-80A4-4869-B215-3A7001878577.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "71368733-80A4-4869-B215-3A7001878577.sonar.sources",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\obj\\BlazorAdmin.csproj.nuget.dgspec.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\obj\\project.assets.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\Properties\\launchSettings.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\wwwroot\\appsettings.Development.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\wwwroot\\appsettings.Docker.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\wwwroot\\appsettings.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\wwwroot\\css\\admin.css,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\bin\\Debug\\net8.0\\BlazorAdmin.staticwebassets.endpoints.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\bin\\Debug\\net8.0\\BlazorAdmin.staticwebassets.runtime.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\bin\\Debug\\net8.0\\dotnet.js,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\bin\\Debug\\net8.0\\dotnet.native.js,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\bin\\Debug\\net8.0\\dotnet.runtime.js,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\bin\\Debug\\net8.0\\emcc-props.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\obj\\Debug\\net8.0\\blazor.boot.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\obj\\Debug\\net8.0\\blazor.build.boot-extension.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\obj\\Debug\\net8.0\\BlazorAdmin.sourcelink.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\obj\\Debug\\net8.0\\rbcswa.dswa.cache.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\obj\\Debug\\net8.0\\rjimswa.dswa.cache.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\obj\\Debug\\net8.0\\rjsmcshtml.dswa.cache.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\obj\\Debug\\net8.0\\rjsmrazor.dswa.cache.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\obj\\Debug\\net8.0\\rpswa.dswa.cache.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\obj\\Debug\\net8.0\\staticwebassets.build.endpoints.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\obj\\Debug\\net8.0\\staticwebassets.build.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\obj\\Debug\\net8.0\\staticwebassets.development.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\wwwroot\\css\\bootstrap\\bootstrap.min.css,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\bin\\Debug\\net8.0\\wwwroot\\_framework\\blazor.boot.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\bin\\Debug\\net8.0\\wwwroot\\_framework\\blazor.webassembly.js,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\bin\\Debug\\net8.0\\wwwroot\\_framework\\dotnet.js,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\bin\\Debug\\net8.0\\wwwroot\\_framework\\dotnet.native.js,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\bin\\Debug\\net8.0\\wwwroot\\_framework\\dotnet.runtime.js,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\bin\\Debug\\net8.0\\wwwroot\\_framework\\emcc-props.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\wwwroot\\css\\open-iconic\\font\\css\\open-iconic-bootstrap.min.css,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\CustomAuthStateProvider.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\Helpers\\BlazorComponent.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\Helpers\\BlazorLayoutComponent.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\Helpers\\RefreshBroadcast.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\Helpers\\ToastComponent.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\JavaScript\\Cookies.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\JavaScript\\Css.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\JavaScript\\JSInteropConstants.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\JavaScript\\Route.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\Pages\\CatalogItemPage\\List.razor.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\Program.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\ServicesConfiguration.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\Services\\CachedCatalogItemServiceDecorator.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\Services\\CachedCatalogLookupDataServiceDecorator .cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\Services\\CacheEntry.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\Services\\CatalogItemService.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\Services\\CatalogLookupDataService.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\Services\\HttpService.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\Services\\ToastService.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\Shared\\CustomInputSelect.cs,\"C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\obj\\Debug\\net8.0\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs\",C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\obj\\Debug\\net8.0\\BlazorAdmin.AssemblyInfo.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\wwwroot\\css\\bootstrap\\bootstrap.min.css.map,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\wwwroot\\css\\open-iconic\\FONT-LICENSE,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\wwwroot\\css\\open-iconic\\font\\fonts\\open-iconic.eot,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\wwwroot\\css\\open-iconic\\font\\fonts\\open-iconic.otf,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\wwwroot\\css\\open-iconic\\font\\fonts\\open-iconic.svg,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\wwwroot\\css\\open-iconic\\font\\fonts\\open-iconic.ttf,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\wwwroot\\css\\open-iconic\\font\\fonts\\open-iconic.woff,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\wwwroot\\css\\open-iconic\\ICON-LICENSE,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\wwwroot\\css\\open-iconic\\README.md,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\App.razor,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\Pages\\CatalogItemPage\\Create.razor,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\Pages\\CatalogItemPage\\Delete.razor,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\Pages\\CatalogItemPage\\Details.razor,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\Pages\\CatalogItemPage\\Edit.razor,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\Pages\\CatalogItemPage\\List.razor,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\Pages\\Logout.razor,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\Shared\\MainLayout.razor,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\Shared\\NavMenu.razor,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\Shared\\RedirectToLogin.razor,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\Shared\\Spinner.razor,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\Shared\\Toast.razor,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\BlazorAdmin\\_Imports.razor"
+    },
+    {
+      "key": "71368733-80A4-4869-B215-3A7001878577.sonar.cs.analyzer.projectOutPaths",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.sonarqube\\out\\3"
+    },
+    {
+      "key": "71368733-80A4-4869-B215-3A7001878577.sonar.cs.roslyn.reportFilePaths",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.sonarqube\\out\\3\\Issues.json"
+    },
+    {
+      "key": "71368733-80A4-4869-B215-3A7001878577.sonar.cs.scanner.telemetry",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.sonarqube\\out\\3\\Telemetry.json"
+    },
+    {
+      "key": "7C461394-ABDC-43CD-A798-71249C58BA67.sonar.projectKey",
+      "value": "eShopOnWeb:7C461394-ABDC-43CD-A798-71249C58BA67"
+    },
+    {
+      "key": "7C461394-ABDC-43CD-A798-71249C58BA67.sonar.projectName",
+      "value": "Infrastructure"
+    },
+    {
+      "key": "7C461394-ABDC-43CD-A798-71249C58BA67.sonar.projectBaseDir",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Infrastructure"
+    },
+    {
+      "key": "7C461394-ABDC-43CD-A798-71249C58BA67.sonar.working.directory",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.sonarqube\\out\\.sonar\\mod5"
+    },
+    {
+      "key": "7C461394-ABDC-43CD-A798-71249C58BA67.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "7C461394-ABDC-43CD-A798-71249C58BA67.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "7C461394-ABDC-43CD-A798-71249C58BA67.sonar.sources",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Infrastructure\\obj\\Infrastructure.csproj.nuget.dgspec.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Infrastructure\\obj\\project.assets.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Infrastructure\\bin\\Debug\\net8.0\\Infrastructure.deps.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Infrastructure\\obj\\Debug\\net8.0\\Infrastructure.sourcelink.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Infrastructure\\Data\\CatalogContext.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Infrastructure\\Data\\CatalogContextSeed.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Infrastructure\\Data\\Config\\BasketConfiguration.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Infrastructure\\Data\\Config\\BasketItemConfiguration.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Infrastructure\\Data\\Config\\CatalogBrandConfiguration.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Infrastructure\\Data\\Config\\CatalogItemConfiguration.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Infrastructure\\Data\\Config\\CatalogTypeConfiguration.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Infrastructure\\Data\\Config\\OrderConfiguration.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Infrastructure\\Data\\Config\\OrderItemConfiguration.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Infrastructure\\Data\\EfRepository.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Infrastructure\\Data\\FileItem.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Infrastructure\\Data\\Migrations\\20201202111507_InitialModel.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Infrastructure\\Data\\Migrations\\20201202111507_InitialModel.Designer.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Infrastructure\\Data\\Migrations\\20211026175614_FixBuyerId.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Infrastructure\\Data\\Migrations\\20211026175614_FixBuyerId.Designer.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Infrastructure\\Data\\Migrations\\20211231093753_FixShipToAddress.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Infrastructure\\Data\\Migrations\\20211231093753_FixShipToAddress.Designer.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Infrastructure\\Data\\Migrations\\CatalogContextModelSnapshot.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Infrastructure\\Data\\Queries\\BasketQueryService.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Infrastructure\\Dependencies.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Infrastructure\\Identity\\AppIdentityDbContext.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Infrastructure\\Identity\\AppIdentityDbContextSeed.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Infrastructure\\Identity\\ApplicationUser.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Infrastructure\\Identity\\IdentityTokenClaimService.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Infrastructure\\Identity\\Migrations\\20201202111612_InitialIdentityModel.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Infrastructure\\Identity\\Migrations\\20201202111612_InitialIdentityModel.Designer.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Infrastructure\\Identity\\Migrations\\AppIdentityDbContextModelSnapshot.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Infrastructure\\Identity\\UserNotFoundException.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Infrastructure\\Logging\\LoggerAdapter.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Infrastructure\\Services\\EmailSender.cs"
+    },
+    {
+      "key": "7C461394-ABDC-43CD-A798-71249C58BA67.sonar.cs.analyzer.projectOutPaths",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.sonarqube\\out\\4"
+    },
+    {
+      "key": "7C461394-ABDC-43CD-A798-71249C58BA67.sonar.cs.roslyn.reportFilePaths",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.sonarqube\\out\\4\\Issues.json"
+    },
+    {
+      "key": "7C461394-ABDC-43CD-A798-71249C58BA67.sonar.cs.scanner.telemetry",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.sonarqube\\out\\4\\Telemetry.json"
+    },
+    {
+      "key": "B5E4F33C-4667-4A55-AF6A-740F84C4CF3A.sonar.projectKey",
+      "value": "eShopOnWeb:B5E4F33C-4667-4A55-AF6A-740F84C4CF3A"
+    },
+    {
+      "key": "B5E4F33C-4667-4A55-AF6A-740F84C4CF3A.sonar.projectName",
+      "value": "PublicApi"
+    },
+    {
+      "key": "B5E4F33C-4667-4A55-AF6A-740F84C4CF3A.sonar.projectBaseDir",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi"
+    },
+    {
+      "key": "B5E4F33C-4667-4A55-AF6A-740F84C4CF3A.sonar.working.directory",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.sonarqube\\out\\.sonar\\mod6"
+    },
+    {
+      "key": "B5E4F33C-4667-4A55-AF6A-740F84C4CF3A.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "B5E4F33C-4667-4A55-AF6A-740F84C4CF3A.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "B5E4F33C-4667-4A55-AF6A-740F84C4CF3A.sonar.sources",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\appsettings.Development.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\appsettings.Docker.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\appsettings.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\Dockerfile,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\obj\\project.assets.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\obj\\PublicApi.csproj.nuget.dgspec.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\Properties\\launchSettings.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\bin\\Debug\\net8.0\\appsettings.Development.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\bin\\Debug\\net8.0\\appsettings.Docker.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\bin\\Debug\\net8.0\\appsettings.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\bin\\Debug\\net8.0\\PublicApi.deps.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\bin\\Debug\\net8.0\\PublicApi.runtimeconfig.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\bin\\Debug\\net8.0\\PublicApi.staticwebassets.endpoints.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\bin\\Debug\\net8.0\\PublicApi.staticwebassets.runtime.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\obj\\Debug\\net8.0\\PublicApi.sourcelink.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\obj\\Debug\\net8.0\\rjsmcshtml.dswa.cache.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\obj\\Debug\\net8.0\\rjsmrazor.dswa.cache.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\obj\\Debug\\net8.0\\rpswa.dswa.cache.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\obj\\Debug\\net8.0\\staticwebassets.build.endpoints.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\obj\\Debug\\net8.0\\staticwebassets.build.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\obj\\Debug\\net8.0\\staticwebassets.development.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\AuthEndpoints\\AuthenticateEndpoint.AuthenticateRequest.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\AuthEndpoints\\AuthenticateEndpoint.AuthenticateResponse.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\AuthEndpoints\\AuthenticateEndpoint.ClaimValue.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\AuthEndpoints\\AuthenticateEndpoint.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\AuthEndpoints\\AuthenticateEndpoint.UserInfo.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\BaseMessage.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\BaseRequest.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\BaseResponse.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\CatalogBrandEndpoints\\CatalogBrandDto.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\CatalogBrandEndpoints\\CatalogBrandListEndpoint.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\CatalogBrandEndpoints\\CatalogBrandListEndpoint.ListCatalogBrandsResponse.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\CatalogItemEndpoints\\CatalogItemDto.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\CatalogItemEndpoints\\CatalogItemGetByIdEndpoint.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\CatalogItemEndpoints\\CatalogItemGetByIdEndpoint.GetByIdCatalogItemRequest.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\CatalogItemEndpoints\\CatalogItemGetByIdEndpoint.GetByIdCatalogItemResponse.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\CatalogItemEndpoints\\CatalogItemListPagedEndpoint.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\CatalogItemEndpoints\\CatalogItemListPagedEndpoint.ListPagedCatalogItemRequest.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\CatalogItemEndpoints\\CatalogItemListPagedEndpoint.ListPagedCatalogItemResponse.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\CatalogItemEndpoints\\CreateCatalogItemEndpoint.CreateCatalogItemRequest.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\CatalogItemEndpoints\\CreateCatalogItemEndpoint.CreateCatalogItemResponse.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\CatalogItemEndpoints\\CreateCatalogItemEndpoint.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\CatalogItemEndpoints\\DeleteCatalogItemEndpoint.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\CatalogItemEndpoints\\DeleteCatalogItemEndpoint.DeleteCatalogItemRequest.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\CatalogItemEndpoints\\DeleteCatalogItemEndpoint.DeleteCatalogItemResponse.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\CatalogItemEndpoints\\UpdateCatalogItemEndpoint.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\CatalogItemEndpoints\\UpdateCatalogItemEndpoint.UpdateCatalogItemRequest.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\CatalogItemEndpoints\\UpdateCatalogItemEndpoint.UpdateCatalogItemResponse.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\CatalogTypeEndpoints\\CatalogTypeDto.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\CatalogTypeEndpoints\\CatalogTypeListEndpoint.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\CatalogTypeEndpoints\\CatalogTypeListEndpoint.ListCatalogTypesResponse.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\CustomSchemaFilters.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\ImageValidators.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\MappingProfile.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\Middleware\\ExceptionMiddleware.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\Program.cs,\"C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\obj\\Debug\\net8.0\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs\",C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\obj\\Debug\\net8.0\\PublicApi.AssemblyInfo.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\obj\\Debug\\net8.0\\PublicApi.MvcApplicationPartsAssemblyInfo.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\PublicApi\\README.md"
+    },
+    {
+      "key": "B5E4F33C-4667-4A55-AF6A-740F84C4CF3A.sonar.cs.analyzer.projectOutPaths",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.sonarqube\\out\\5"
+    },
+    {
+      "key": "B5E4F33C-4667-4A55-AF6A-740F84C4CF3A.sonar.cs.roslyn.reportFilePaths",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.sonarqube\\out\\5\\Issues.json"
+    },
+    {
+      "key": "B5E4F33C-4667-4A55-AF6A-740F84C4CF3A.sonar.cs.scanner.telemetry",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.sonarqube\\out\\5\\Telemetry.json"
+    },
+    {
+      "key": "227CF035-29B0-448D-97E4-944F9EA850E5.sonar.projectKey",
+      "value": "eShopOnWeb:227CF035-29B0-448D-97E4-944F9EA850E5"
+    },
+    {
+      "key": "227CF035-29B0-448D-97E4-944F9EA850E5.sonar.projectName",
+      "value": "Web"
+    },
+    {
+      "key": "227CF035-29B0-448D-97E4-944F9EA850E5.sonar.projectBaseDir",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web"
+    },
+    {
+      "key": "227CF035-29B0-448D-97E4-944F9EA850E5.sonar.working.directory",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.sonarqube\\out\\.sonar\\mod7"
+    },
+    {
+      "key": "227CF035-29B0-448D-97E4-944F9EA850E5.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "227CF035-29B0-448D-97E4-944F9EA850E5.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "227CF035-29B0-448D-97E4-944F9EA850E5.sonar.sources",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\appsettings.Development.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\appsettings.Docker.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\appsettings.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\bundleconfig.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\compilerconfig.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Dockerfile,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\libman.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\.config\\dotnet-tools.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\obj\\project.assets.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\obj\\Web.csproj.nuget.dgspec.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Pages\\Error.cshtml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Pages\\Index.cshtml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Pages\\Privacy.cshtml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Pages\\_ViewImports.cshtml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Pages\\_ViewStart.cshtml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Properties\\launchSettings.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Views\\_ViewImports.cshtml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Views\\_ViewStart.cshtml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Pages\\Admin\\EditCatalogItem.cshtml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Pages\\Admin\\Index.cshtml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Pages\\Basket\\Checkout.cshtml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Pages\\Basket\\Index.cshtml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Pages\\Basket\\Success.cshtml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Pages\\Shared\\_editCatalog.cshtml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Pages\\Shared\\_pagination.cshtml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Pages\\Shared\\_product.cshtml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Views\\Account\\Lockout.cshtml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Views\\Account\\LoginWith2fa.cshtml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Views\\Manage\\ChangePassword.cshtml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Views\\Manage\\Disable2fa.cshtml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Views\\Manage\\EnableAuthenticator.cshtml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Views\\Manage\\ExternalLogins.cshtml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Views\\Manage\\GenerateRecoveryCodes.cshtml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Views\\Manage\\MyAccount.cshtml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Views\\Manage\\ResetAuthenticator.cshtml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Views\\Manage\\SetPassword.cshtml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Views\\Manage\\ShowRecoverCodes.cshtml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Views\\Manage\\TwoFactorAuthentication.cshtml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Views\\Manage\\_Layout.cshtml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Views\\Manage\\_ManageNav.cshtml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Views\\Manage\\_StatusMessage.cshtml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Views\\Manage\\_ViewImports.cshtml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Views\\Order\\Detail.cshtml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Views\\Order\\MyOrders.cshtml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Views\\Shared\\Error.cshtml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Views\\Shared\\_CookieConsentPartial.cshtml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Views\\Shared\\_Layout.cshtml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Views\\Shared\\_LoginPartial.cshtml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Views\\Shared\\_ValidationScriptsPartial.cshtml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\css\\app.component.css,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\css\\app.component.min.css,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\css\\app.component.scss,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\css\\app.css,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\css\\app.min.css,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\css\\site.min.css,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\css\\_variables.css,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\css\\_variables.min.css,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\css\\_variables.scss,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\js\\site.js,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\js\\site.min.js,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Areas\\Identity\\Pages\\_ValidationScriptsPartial.cshtml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Areas\\Identity\\Pages\\_ViewImports.cshtml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Areas\\Identity\\Pages\\_ViewStart.cshtml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\bin\\Debug\\net8.0\\appsettings.Development.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\bin\\Debug\\net8.0\\appsettings.Docker.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\bin\\Debug\\net8.0\\appsettings.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\bin\\Debug\\net8.0\\BlazorAdmin.staticwebassets.endpoints.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\bin\\Debug\\net8.0\\BlazorAdmin.staticwebassets.runtime.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\bin\\Debug\\net8.0\\bundleconfig.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\bin\\Debug\\net8.0\\libman.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\bin\\Debug\\net8.0\\Web.deps.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\bin\\Debug\\net8.0\\Web.runtimeconfig.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\bin\\Debug\\net8.0\\Web.staticwebassets.endpoints.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\bin\\Debug\\net8.0\\Web.staticwebassets.runtime.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\obj\\Debug\\net8.0\\rjimswa.dswa.cache.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\obj\\Debug\\net8.0\\rjsmcshtml.dswa.cache.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\obj\\Debug\\net8.0\\rjsmrazor.dswa.cache.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\obj\\Debug\\net8.0\\rpswa.dswa.cache.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\obj\\Debug\\net8.0\\staticwebassets.build.endpoints.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\obj\\Debug\\net8.0\\staticwebassets.build.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\obj\\Debug\\net8.0\\staticwebassets.development.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\obj\\Debug\\net8.0\\Web.sourcelink.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\css\\basket\\basket.component.css,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\css\\basket\\basket.component.min.css,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\css\\basket\\basket.component.scss,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\css\\catalog\\catalog.component.css,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\css\\catalog\\catalog.component.min.css,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\css\\catalog\\catalog.component.scss,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\css\\catalog\\pager.css,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\css\\orders\\orders.component.css,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\css\\orders\\orders.component.min.css,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\css\\orders\\orders.component.scss,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\lib\\jquery\\jquery.js,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\lib\\jquery\\jquery.min.js,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\lib\\jquery\\jquery.slim.js,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\lib\\jquery\\jquery.slim.min.js,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\lib\\jquery-validate\\jquery.validate.js,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\lib\\jquery-validate\\jquery.validate.min.js,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\lib\\toastr\\toastr.css,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\lib\\toastr\\toastr.min.css,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\lib\\toastr\\toastr.min.js,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Areas\\Identity\\Pages\\Account\\ConfirmEmail.cshtml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Areas\\Identity\\Pages\\Account\\Login.cshtml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Areas\\Identity\\Pages\\Account\\Logout.cshtml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Areas\\Identity\\Pages\\Account\\Register.cshtml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Areas\\Identity\\Pages\\Account\\_ViewImports.cshtml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\bin\\Debug\\net8.0\\BlazorDebugProxy\\BrowserDebugHost.runtimeconfig.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Pages\\Shared\\Components\\BasketComponent\\Default.cshtml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Views\\Shared\\Components\\Basket\\Default.cshtml,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\css\\basket\\basket-status\\basket-status.component.css,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\css\\basket\\basket-status\\basket-status.component.min.css,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\css\\basket\\basket-status\\basket-status.component.scss,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\css\\shared\\components\\header\\header.css,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\css\\shared\\components\\header\\header.min.css,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\css\\shared\\components\\header\\header.scss,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\css\\shared\\components\\identity\\identity.css,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\css\\shared\\components\\identity\\identity.min.css,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\css\\shared\\components\\identity\\identity.scss,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\css\\shared\\components\\pager\\pager.css,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\css\\shared\\components\\pager\\pager.min.css,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\css\\shared\\components\\pager\\pager.scss,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\lib\\@aspnet\\signalr\\dist\\browser\\signalr.js,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\lib\\@aspnet\\signalr\\dist\\browser\\signalr.min.js,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Areas\\Identity\\IdentityHostingStartup.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Areas\\Identity\\Pages\\Account\\ConfirmEmail.cshtml.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Configuration\\ConfigureCookieSettings.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Configuration\\ConfigureCoreServices.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Configuration\\ConfigureWebServices.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Configuration\\DatabaseConfiguration.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Configuration\\HealthCheckConfiguration.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Configuration\\MiddlewareConfiguration.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Configuration\\RevokeAuthenticationEvents.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Configuration\\WebApplicationExtensions.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Constants.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Controllers\\Api\\BaseApiController.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Controllers\\ManageController.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Controllers\\OrderController.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Controllers\\UserController.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Extensions\\CacheHelpers.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Extensions\\EmailSenderExtensions.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Extensions\\UrlHelperExtensions.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Features\\MyOrders\\GetMyOrders.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Features\\MyOrders\\GetMyOrdersHandler.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Features\\OrderDetails\\GetOrderDetails.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Features\\OrderDetails\\GetOrderDetailsHandler.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\HealthChecks\\ApiHealthCheck.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\HealthChecks\\HomePageHealthCheck.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Interfaces\\IBasketViewModelService.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Interfaces\\ICatalogItemViewModelService.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Interfaces\\ICatalogViewModelService.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Pages\\Admin\\EditCatalogItem.cshtml.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Pages\\Admin\\Index.cshtml.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Pages\\Basket\\BasketItemViewModel.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Pages\\Basket\\BasketViewModel.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Pages\\Basket\\Checkout.cshtml.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Pages\\Basket\\Index.cshtml.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Pages\\Basket\\Success.cshtml.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Pages\\Error.cshtml.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Pages\\Index.cshtml.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Pages\\Privacy.cshtml.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Pages\\Shared\\Components\\BasketComponent\\Basket.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Program.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Services\\BasketViewModelService.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Services\\CachedCatalogViewModelService.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Services\\CatalogItemViewModelService.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Services\\CatalogViewModelService.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\SlugifyParameterTransformer.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\ViewModels\\Account\\LoginViewModel.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\ViewModels\\Account\\LoginWith2faViewModel.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\ViewModels\\Account\\RegisterViewModel.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\ViewModels\\Account\\ResetPasswordViewModel.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\ViewModels\\BasketComponentViewModel.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\ViewModels\\CatalogIndexViewModel.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\ViewModels\\CatalogItemViewModel.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\ViewModels\\File\\FileViewModel.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\ViewModels\\Manage\\ChangePasswordViewModel.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\ViewModels\\Manage\\EnableAuthenticatorViewModel.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\ViewModels\\Manage\\ExternalLoginsViewModel.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\ViewModels\\Manage\\IndexViewModel.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\ViewModels\\Manage\\RemoveLoginViewModel.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\ViewModels\\Manage\\SetPasswordViewModel.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\ViewModels\\Manage\\ShowRecoveryCodesViewModel.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\ViewModels\\Manage\\TwoFactorAuthenticationViewModel.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\ViewModels\\OrderDetailViewModel.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\ViewModels\\OrderItemViewModel.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\ViewModels\\OrderViewModel.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\ViewModels\\PaginationInfoViewModel.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\Views\\Manage\\ManageNavPages.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\obj\\Debug\\net8.0\\Web.GlobalUsings.g.cs,\"C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\obj\\Debug\\net8.0\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs\",C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\obj\\Debug\\net8.0\\Web.AssemblyInfo.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\obj\\Debug\\net8.0\\Web.MvcApplicationPartsAssemblyInfo.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\obj\\Debug\\net8.0\\Web.RazorAssemblyInfo.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\favicon.ico,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\fonts\\Montserrat-Bold.eot,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\fonts\\Montserrat-Bold.svg,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\fonts\\Montserrat-Bold.ttf,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\fonts\\Montserrat-Bold.woff,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\fonts\\Montserrat-Bold.woff2,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\fonts\\Montserrat-Regular.eot,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\fonts\\Montserrat-Regular.svg,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\fonts\\Montserrat-Regular.ttf,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\fonts\\Montserrat-Regular.woff,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\fonts\\Montserrat-Regular.woff2,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\images\\arrow-down.png,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\images\\arrow-right.svg,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\images\\brand.png,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\images\\cart.png,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\images\\logout.png,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\images\\main_banner.png,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\images\\main_banner_text.png,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\images\\main_banner_text.svg,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\images\\my_orders.png,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\images\\products\\1.png,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\images\\products\\10.png,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\images\\products\\11.png,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\images\\products\\12.png,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\images\\products\\2.png,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\images\\products\\3.png,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\images\\products\\4.png,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\images\\products\\5.jpg,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\images\\products\\5.png,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\images\\products\\6.png,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\images\\products\\7.png,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\images\\products\\8.png,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\images\\products\\9.png,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\images\\products\\eCatalog-item-default.png,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\images\\refresh.svg,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\lib\\jquery\\jquery.min.map,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\lib\\jquery\\jquery.slim.min.map,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\wwwroot\\lib\\toastr\\toastr.js.map,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\compilerconfig.json.defaults,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\src\\Web\\key-768c1632-cf7b-41a9-bb7a-bff228ae8fba.xml"
+    },
+    {
+      "key": "227CF035-29B0-448D-97E4-944F9EA850E5.sonar.cs.analyzer.projectOutPaths",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.sonarqube\\out\\6"
+    },
+    {
+      "key": "227CF035-29B0-448D-97E4-944F9EA850E5.sonar.cs.roslyn.reportFilePaths",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.sonarqube\\out\\6\\Issues.json"
+    },
+    {
+      "key": "227CF035-29B0-448D-97E4-944F9EA850E5.sonar.cs.scanner.telemetry",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.sonarqube\\out\\6\\Telemetry.json"
+    },
+    {
+      "key": "EF6877E6-59CB-43A7-8C2C-E70DD70CC5B6.sonar.projectKey",
+      "value": "eShopOnWeb:EF6877E6-59CB-43A7-8C2C-E70DD70CC5B6"
+    },
+    {
+      "key": "EF6877E6-59CB-43A7-8C2C-E70DD70CC5B6.sonar.projectName",
+      "value": "UnitTests"
+    },
+    {
+      "key": "EF6877E6-59CB-43A7-8C2C-E70DD70CC5B6.sonar.projectBaseDir",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\UnitTests"
+    },
+    {
+      "key": "EF6877E6-59CB-43A7-8C2C-E70DD70CC5B6.sonar.working.directory",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.sonarqube\\out\\.sonar\\mod8"
+    },
+    {
+      "key": "EF6877E6-59CB-43A7-8C2C-E70DD70CC5B6.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "EF6877E6-59CB-43A7-8C2C-E70DD70CC5B6.sonar.sources",
+      "value": ""
+    },
+    {
+      "key": "EF6877E6-59CB-43A7-8C2C-E70DD70CC5B6.sonar.tests",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\UnitTests\\obj\\project.assets.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\UnitTests\\obj\\UnitTests.csproj.nuget.dgspec.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\UnitTests\\bin\\Debug\\net8.0\\appsettings.Development.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\UnitTests\\bin\\Debug\\net8.0\\appsettings.Docker.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\UnitTests\\bin\\Debug\\net8.0\\appsettings.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\UnitTests\\bin\\Debug\\net8.0\\BlazorAdmin.staticwebassets.endpoints.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\UnitTests\\bin\\Debug\\net8.0\\BlazorAdmin.staticwebassets.runtime.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\UnitTests\\bin\\Debug\\net8.0\\bundleconfig.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\UnitTests\\bin\\Debug\\net8.0\\libman.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\UnitTests\\bin\\Debug\\net8.0\\UnitTests.deps.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\UnitTests\\bin\\Debug\\net8.0\\UnitTests.runtimeconfig.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\UnitTests\\bin\\Debug\\net8.0\\Web.deps.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\UnitTests\\bin\\Debug\\net8.0\\Web.runtimeconfig.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\UnitTests\\bin\\Debug\\net8.0\\Web.staticwebassets.endpoints.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\UnitTests\\bin\\Debug\\net8.0\\Web.staticwebassets.runtime.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\UnitTests\\obj\\Debug\\net8.0\\UnitTests.sourcelink.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\UnitTests\\bin\\Debug\\net8.0\\BlazorDebugProxy\\BrowserDebugHost.runtimeconfig.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\UnitTests\\ApplicationCore\\Entities\\BasketTests\\BasketAddItem.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\UnitTests\\ApplicationCore\\Entities\\BasketTests\\BasketRemoveEmptyItems.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\UnitTests\\ApplicationCore\\Entities\\BasketTests\\BasketTotalItems.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\UnitTests\\ApplicationCore\\Entities\\OrderTests\\OrderTotal.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\UnitTests\\ApplicationCore\\Extensions\\JsonExtensions.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\UnitTests\\ApplicationCore\\Extensions\\TestChild.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\UnitTests\\ApplicationCore\\Extensions\\TestParent.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\UnitTests\\ApplicationCore\\Services\\BasketServiceTests\\AddItemToBasket.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\UnitTests\\ApplicationCore\\Services\\BasketServiceTests\\DeleteBasket.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\UnitTests\\ApplicationCore\\Services\\BasketServiceTests\\TransferBasket.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\UnitTests\\ApplicationCore\\Specifications\\BasketWithItemsSpecification.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\UnitTests\\ApplicationCore\\Specifications\\CatalogFilterPaginatedSpecification.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\UnitTests\\ApplicationCore\\Specifications\\CatalogFilterSpecification.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\UnitTests\\ApplicationCore\\Specifications\\CatalogItemsSpecification.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\UnitTests\\ApplicationCore\\Specifications\\CustomerOrdersWithItemsSpecification.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\UnitTests\\Builders\\AddressBuilder.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\UnitTests\\Builders\\BasketBuilder.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\UnitTests\\Builders\\OrderBuilder.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\UnitTests\\MediatorHandlers\\OrdersTests\\GetMyOrders.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\UnitTests\\MediatorHandlers\\OrdersTests\\GetOrderDetails.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\UnitTests\\Web\\Extensions\\CacheHelpersTests\\GenerateBrandsCacheKey.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\UnitTests\\Web\\Extensions\\CacheHelpersTests\\GenerateCatalogItemCacheKey.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\UnitTests\\Web\\Extensions\\CacheHelpersTests\\GenerateTypesCacheKey.cs"
+    },
+    {
+      "key": "EF6877E6-59CB-43A7-8C2C-E70DD70CC5B6.sonar.cs.analyzer.projectOutPaths",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.sonarqube\\out\\7"
+    },
+    {
+      "key": "EF6877E6-59CB-43A7-8C2C-E70DD70CC5B6.sonar.cs.roslyn.reportFilePaths",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.sonarqube\\out\\7\\Issues.json"
+    },
+    {
+      "key": "EF6877E6-59CB-43A7-8C2C-E70DD70CC5B6.sonar.cs.scanner.telemetry",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.sonarqube\\out\\7\\Telemetry.json"
+    },
+    {
+      "key": "D53EF010-8F8C-4337-A059-456E19D8AE63.sonar.projectKey",
+      "value": "eShopOnWeb:D53EF010-8F8C-4337-A059-456E19D8AE63"
+    },
+    {
+      "key": "D53EF010-8F8C-4337-A059-456E19D8AE63.sonar.projectName",
+      "value": "PublicApiIntegrationTests"
+    },
+    {
+      "key": "D53EF010-8F8C-4337-A059-456E19D8AE63.sonar.projectBaseDir",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\PublicApiIntegrationTests"
+    },
+    {
+      "key": "D53EF010-8F8C-4337-A059-456E19D8AE63.sonar.working.directory",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.sonarqube\\out\\.sonar\\mod9"
+    },
+    {
+      "key": "D53EF010-8F8C-4337-A059-456E19D8AE63.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "D53EF010-8F8C-4337-A059-456E19D8AE63.sonar.sources",
+      "value": ""
+    },
+    {
+      "key": "D53EF010-8F8C-4337-A059-456E19D8AE63.sonar.tests",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\PublicApiIntegrationTests\\appsettings.test.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\PublicApiIntegrationTests\\obj\\project.assets.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\PublicApiIntegrationTests\\obj\\PublicApiIntegrationTests.csproj.nuget.dgspec.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\PublicApiIntegrationTests\\bin\\Debug\\net8.0\\ApplicationCore.deps.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\PublicApiIntegrationTests\\bin\\Debug\\net8.0\\appsettings.Development.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\PublicApiIntegrationTests\\bin\\Debug\\net8.0\\appsettings.Docker.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\PublicApiIntegrationTests\\bin\\Debug\\net8.0\\appsettings.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\PublicApiIntegrationTests\\bin\\Debug\\net8.0\\appsettings.test.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\PublicApiIntegrationTests\\bin\\Debug\\net8.0\\BlazorAdmin.staticwebassets.endpoints.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\PublicApiIntegrationTests\\bin\\Debug\\net8.0\\BlazorAdmin.staticwebassets.runtime.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\PublicApiIntegrationTests\\bin\\Debug\\net8.0\\BlazorShared.deps.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\PublicApiIntegrationTests\\bin\\Debug\\net8.0\\bundleconfig.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\PublicApiIntegrationTests\\bin\\Debug\\net8.0\\Infrastructure.deps.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\PublicApiIntegrationTests\\bin\\Debug\\net8.0\\libman.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\PublicApiIntegrationTests\\bin\\Debug\\net8.0\\MvcTestingAppManifest.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\PublicApiIntegrationTests\\bin\\Debug\\net8.0\\PublicApi.deps.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\PublicApiIntegrationTests\\bin\\Debug\\net8.0\\PublicApi.runtimeconfig.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\PublicApiIntegrationTests\\bin\\Debug\\net8.0\\PublicApi.staticwebassets.endpoints.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\PublicApiIntegrationTests\\bin\\Debug\\net8.0\\PublicApi.staticwebassets.runtime.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\PublicApiIntegrationTests\\bin\\Debug\\net8.0\\PublicApiIntegrationTests.deps.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\PublicApiIntegrationTests\\bin\\Debug\\net8.0\\PublicApiIntegrationTests.runtimeconfig.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\PublicApiIntegrationTests\\bin\\Debug\\net8.0\\Web.deps.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\PublicApiIntegrationTests\\bin\\Debug\\net8.0\\Web.runtimeconfig.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\PublicApiIntegrationTests\\bin\\Debug\\net8.0\\Web.staticwebassets.endpoints.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\PublicApiIntegrationTests\\bin\\Debug\\net8.0\\Web.staticwebassets.runtime.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\PublicApiIntegrationTests\\obj\\Debug\\net8.0\\MvcTestingAppManifest.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\PublicApiIntegrationTests\\obj\\Debug\\net8.0\\PublicApiIntegrationTests.sourcelink.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\PublicApiIntegrationTests\\bin\\Debug\\net8.0\\BlazorDebugProxy\\BrowserDebugHost.runtimeconfig.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\PublicApiIntegrationTests\\ApiTokenHelper.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\PublicApiIntegrationTests\\AuthEndpoints\\AuthenticateEndpointTest.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\PublicApiIntegrationTests\\CatalogItemEndpoints\\CatalogItemGetByIdEndpointTest.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\PublicApiIntegrationTests\\CatalogItemEndpoints\\CatalogItemListPagedEndpoint.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\PublicApiIntegrationTests\\CatalogItemEndpoints\\CreateCatalogItemEndpointTest.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\PublicApiIntegrationTests\\CatalogItemEndpoints\\DeleteCatalogItemEndpointTest.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\PublicApiIntegrationTests\\ProgramTest.cs"
+    },
+    {
+      "key": "D53EF010-8F8C-4337-A059-456E19D8AE63.sonar.cs.analyzer.projectOutPaths",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.sonarqube\\out\\8"
+    },
+    {
+      "key": "D53EF010-8F8C-4337-A059-456E19D8AE63.sonar.cs.roslyn.reportFilePaths",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.sonarqube\\out\\8\\Issues.json"
+    },
+    {
+      "key": "D53EF010-8F8C-4337-A059-456E19D8AE63.sonar.cs.scanner.telemetry",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.sonarqube\\out\\8\\Telemetry.json"
+    },
+    {
+      "key": "7EFB5482-F942-4C3D-94B0-9B70596E6D0A.sonar.projectKey",
+      "value": "eShopOnWeb:7EFB5482-F942-4C3D-94B0-9B70596E6D0A"
+    },
+    {
+      "key": "7EFB5482-F942-4C3D-94B0-9B70596E6D0A.sonar.projectName",
+      "value": "FunctionalTests"
+    },
+    {
+      "key": "7EFB5482-F942-4C3D-94B0-9B70596E6D0A.sonar.projectBaseDir",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\FunctionalTests"
+    },
+    {
+      "key": "7EFB5482-F942-4C3D-94B0-9B70596E6D0A.sonar.working.directory",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.sonarqube\\out\\.sonar\\mod10"
+    },
+    {
+      "key": "7EFB5482-F942-4C3D-94B0-9B70596E6D0A.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "7EFB5482-F942-4C3D-94B0-9B70596E6D0A.sonar.sources",
+      "value": ""
+    },
+    {
+      "key": "7EFB5482-F942-4C3D-94B0-9B70596E6D0A.sonar.tests",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\FunctionalTests\\obj\\FunctionalTests.csproj.nuget.dgspec.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\FunctionalTests\\obj\\project.assets.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\FunctionalTests\\bin\\Debug\\net8.0\\ApplicationCore.deps.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\FunctionalTests\\bin\\Debug\\net8.0\\appsettings.Development.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\FunctionalTests\\bin\\Debug\\net8.0\\appsettings.Docker.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\FunctionalTests\\bin\\Debug\\net8.0\\appsettings.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\FunctionalTests\\bin\\Debug\\net8.0\\BlazorAdmin.staticwebassets.endpoints.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\FunctionalTests\\bin\\Debug\\net8.0\\BlazorAdmin.staticwebassets.runtime.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\FunctionalTests\\bin\\Debug\\net8.0\\BlazorShared.deps.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\FunctionalTests\\bin\\Debug\\net8.0\\bundleconfig.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\FunctionalTests\\bin\\Debug\\net8.0\\FunctionalTests.deps.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\FunctionalTests\\bin\\Debug\\net8.0\\FunctionalTests.runtimeconfig.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\FunctionalTests\\bin\\Debug\\net8.0\\Infrastructure.deps.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\FunctionalTests\\bin\\Debug\\net8.0\\libman.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\FunctionalTests\\bin\\Debug\\net8.0\\MvcTestingAppManifest.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\FunctionalTests\\bin\\Debug\\net8.0\\PublicApi.deps.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\FunctionalTests\\bin\\Debug\\net8.0\\PublicApi.runtimeconfig.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\FunctionalTests\\bin\\Debug\\net8.0\\PublicApi.staticwebassets.endpoints.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\FunctionalTests\\bin\\Debug\\net8.0\\PublicApi.staticwebassets.runtime.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\FunctionalTests\\bin\\Debug\\net8.0\\Web.deps.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\FunctionalTests\\bin\\Debug\\net8.0\\Web.runtimeconfig.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\FunctionalTests\\bin\\Debug\\net8.0\\Web.staticwebassets.endpoints.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\FunctionalTests\\bin\\Debug\\net8.0\\Web.staticwebassets.runtime.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\FunctionalTests\\obj\\Debug\\net8.0\\FunctionalTests.sourcelink.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\FunctionalTests\\obj\\Debug\\net8.0\\MvcTestingAppManifest.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\FunctionalTests\\bin\\Debug\\net8.0\\BlazorDebugProxy\\BrowserDebugHost.runtimeconfig.json,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\FunctionalTests\\PublicApi\\ApiTestFixture.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\FunctionalTests\\PublicApi\\ApiTokenHelper.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\FunctionalTests\\PublicApi\\AuthEndpoints\\AuthenticateEndpoint.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\FunctionalTests\\Web\\Controllers\\AccountControllerSignIn.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\FunctionalTests\\Web\\Controllers\\CatalogControllerIndex.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\FunctionalTests\\Web\\Controllers\\OrderControllerIndex.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\FunctionalTests\\Web\\Pages\\Basket\\BasketPageCheckout.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\FunctionalTests\\Web\\Pages\\Basket\\CheckoutTest.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\FunctionalTests\\Web\\Pages\\Basket\\IndexTest.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\FunctionalTests\\Web\\Pages\\HomePageOnGet.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\FunctionalTests\\Web\\WebPageHelpers.cs,C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\tests\\FunctionalTests\\Web\\WebTestFixture.cs"
+    },
+    {
+      "key": "7EFB5482-F942-4C3D-94B0-9B70596E6D0A.sonar.cs.analyzer.projectOutPaths",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.sonarqube\\out\\9"
+    },
+    {
+      "key": "7EFB5482-F942-4C3D-94B0-9B70596E6D0A.sonar.cs.roslyn.reportFilePaths",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.sonarqube\\out\\9\\Issues.json"
+    },
+    {
+      "key": "7EFB5482-F942-4C3D-94B0-9B70596E6D0A.sonar.cs.scanner.telemetry",
+      "value": "C:\\Users\\mixac\\eShopOnWeb\\eShopOnWeb\\.sonarqube\\out\\9\\Telemetry.json"
+    },
+    {
+      "key": "sonar.token",
+      "value": "***"
+    },
+    {
+      "key": "sonar.host.url",
+      "value": "http://localhost:7777"
+    },
+    {
+      "key": "sonar.visualstudio.enable",
+      "value": "false"
+    }
+  ]
+}

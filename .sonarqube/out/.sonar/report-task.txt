@@ -1,0 +1,6 @@
+projectKey=eShopOnWeb
+serverUrl=http://localhost:7777
+serverVersion=26.5.0.122743
+dashboardUrl=http://localhost:7777/dashboard?id=eShopOnWeb
+ceTaskId=464cc438-6d96-4c83-a198-8f8f49b64684
+ceTaskUrl=http://localhost:7777/api/ce/task?id=464cc438-6d96-4c83-a198-8f8f49b64684

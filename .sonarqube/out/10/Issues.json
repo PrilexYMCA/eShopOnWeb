@@ -1,0 +1,55 @@
+{
+  "$schema": "http://json.schemastore.org/sarif-1.0.0",
+  "version": "1.0.0",
+  "runs": [
+    {
+      "tool": {
+        "name": "Компилятор Microsoft (R) Visual C#",
+        "version": "5.6.0.0",
+        "fileVersion": "5.6.0-2.26230.102 (caa81fa4971f74880cdab61990cb1b11420939ec)",
+        "semanticVersion": "5.6.0",
+        "language": "ru-RU"
+      },
+      "results": [
+        {
+          "ruleId": "xUnit2013",
+          "level": "warning",
+          "message": "Do not use Assert.Equal() to check for collection size. Use Assert.Empty instead.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/mixac/eShopOnWeb/eShopOnWeb/tests/IntegrationTests/Repositories/BasketRepositoryTests/SetQuantities.cs",
+                "region": {
+                  "startLine": 38,
+                  "startColumn": 9,
+                  "endLine": 38,
+                  "endColumn": 44
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1,
+            "customProperties": {
+              "MethodName": "Equal",
+              "Replacement": "Empty",
+              "SizeValue": "0"
+            }
+          }
+        }
+      ],
+      "rules": {
+        "xUnit2013": {
+          "id": "xUnit2013",
+          "shortDescription": "Do not use equality check to check for collection size.",
+          "defaultLevel": "warning",
+          "helpUri": "https://xunit.net/xunit.analyzers/rules/xUnit2013",
+          "properties": {
+            "category": "Assertions",
+            "isEnabledByDefault": true
+          }
+        }
+      }
+    }
+  ]
+}

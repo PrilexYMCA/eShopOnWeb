@@ -1,0 +1,1 @@
+VRIC:\Users\mixac\eShopOnWeb\eShopOnWeb\src\BlazorShared\BlazorShared.csprojòCSharp12

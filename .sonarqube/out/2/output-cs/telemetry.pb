@@ -1,0 +1,1 @@
+\ROC:\Users\mixac\eShopOnWeb\eShopOnWeb\src\ApplicationCore\ApplicationCore.csprojòCSharp12
